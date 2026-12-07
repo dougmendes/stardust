@@ -1,0 +1,32 @@
+# Build
+cmake-build-*/
+build/
+out/
+
+# CLion / JetBrains
+.idea/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# MSVC
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Shaders compilados
+*.spv
+
+# Assets grandes (mocap, scans, texturas fonte)
+/assets/raw/
+/data/
+
+# OS
+Thumbs.db
+desktop.ini
